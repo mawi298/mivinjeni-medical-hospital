@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-labelledby="title desc">
+  <title id="title">Mivinjeni Medical Hospital</title>
+  <desc id="desc">Shield logo with red cross, hospital silhouette, and established 2005 text.</desc>
+  <rect width="640" height="180" fill="none"/>
+  <path d="M70 20h120v58c0 50-31 79-60 91-29-12-60-41-60-91V20z" fill="#fff" stroke="#1A73E8" stroke-width="9"/>
+  <path d="M117 50h26v29h29v26h-29v29h-26v-29H88V79h29V50z" fill="#DC2626"/>
+  <path d="M92 139V96h18v43h16V82h17v57h15V104h18v35" fill="none" stroke="#0D9488" stroke-width="8" stroke-linejoin="round"/>
+  <text x="220" y="72" font-family="Poppins, Arial, sans-serif" font-size="34" font-weight="700" fill="#0F172A">Mivinjeni Medical</text>
+  <text x="220" y="112" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600" fill="#1A73E8">Hospital</text>
+  <text x="220" y="146" font-family="Inter, Arial, sans-serif" font-size="17" fill="#0D9488">Care with Compassion - Established 2005</text>
+</svg>

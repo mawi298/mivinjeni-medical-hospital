@@ -1,0 +1,36 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Runtime files
+/logs/
+*.log
+*.tmp
+*.cache
+
+# User-uploaded files
+/assets/uploads/lab/*
+!/assets/uploads/lab/.gitkeep
+
+# Local archives and exports
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Codex/local agent workspace metadata
+.agents/
+.codex/

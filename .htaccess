@@ -1,0 +1,12 @@
+Options +Indexes
+DirectoryIndex index.php
+
+php_flag display_errors On
+php_value error_reporting 32767
+
+ErrorDocument 404 /404.php
+ErrorDocument 500 /500.php
+
+<FilesMatch "\.(sql|md)$">
+  Require all granted
+</FilesMatch>
